@@ -1,0 +1,293 @@
+
+
+
+    
+    
+    <title>MBS Game - Round 3 Comprehensive Analysis</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 20px;
+            background-color: #f9f9f9;
+        }
+        h1, h2, h3, h4 {
+            color: #2980b9; /* Blue Header */
+            border-bottom: 2px solid #ecf0f1;
+            padding-bottom: 10px;
+            margin-top: 30px;
+        }
+        h1 {
+            text-align: center;
+            border-bottom: 3px solid #3498db;
+            font-size: 2.5em;
+        }
+        h2 {
+            font-size: 2em;
+            border-bottom-color: #95a5a6;
+        }
+        h3 {
+            font-size: 1.7em;
+            border-bottom-style: dashed;
+        }
+        h4 {
+            font-size: 1.3em;
+            border-bottom: none;
+        }
+        .team-section {
+            background-color: #ffffff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+        .swot-table th {
+            width: 15%;
+            font-weight: bold;
+            text-align: center;
+        }
+        .strength { background-color: #eafaf1; color: #27ae60; }
+        .weakness { background-color: #fbeee
+        .opportunity { background-color: #eaf2f8; color: #2980b9; }
+        .threat { background-color: #fef5e7; color: #f39c12; }
+        ul {
+            padding-left: 20px;
+            margin-top: 0;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .suggestion {
+            background-color: #e8f4fd;
+            border-left: 5px solid #3498db;
+            padding: 15px;
+            margin-top: 15px;
+        }
+        .chart-container {
+            padding: 20px;
+            background: #fff;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            border-radius: 8px;
+            margin-top: 20px;
+            margin-bottom: 40px;
+        }
+    </style>
+    
+    
+
+
+
+    <h1>MBS Game: Round 3 Comprehensive Analysis</h1>
+
+    <h2>Competitive Landscape: Key Performance Indicators</h2>
+    <p>This section provides a comparative overview of the key metrics that define the competitive landscape in this round.</p>
+
+    <div class="chart-container">
+        <h3>1. Average Net Profit by Team</h3>
+        <p>This chart shows the cumulative profitability of each team. It is a primary indicator of long-term strategic success. Flora, Katie, and Jasmine have established themselves as the most profitable firms, while Brian's strategy has led to catastrophic losses.</p>
+        <canvas id="netProfitChart"></canvas>
+    </div>
+
+    <div class="chart-container">
+        <h3>2. Market Share Distribution (Market 1)</h3>
+        <p>This pie chart illustrates the division of the market. The competition is intense at the top, with a cluster of six teams (Jasmine, Brian, Domique, Katie, Hugo, and Flora) each controlling over 10% of the market.</p>
+        <canvas id="marketShareChart"></canvas>
+    </div>
+
+    <div class="chart-container">
+        <h3>3. Net Profit Margin by Team (Round 3)</h3>
+        <p>Profit margin reveals operational efficiency. Aram, Katie, and Ivy demonstrated excellent profitability this round, far exceeding the industry average of -4.72%. Brian's catastrophic margin highlights a critical pricing failure.</p>
+        <canvas id="profitMarginChart"></canvas>
+    </div>
+    
+    <div class="chart-container">
+        <h3>4. Debt Ratio by Team (Round 3)</h3>
+        <p>This chart assesses financial risk. Brian, Hugo, and Sabiha are carrying dangerously high levels of debt, well above the industry average of 14.26%. In contrast, Yuki and Ivy operate with zero debt, giving them immense financial flexibility.</p>
+        <canvas id="debtRatioChart"></canvas>
+    </div>
+
+    <h2>Detailed Performance Evaluation by Team</h2>
+
+    <div class="team-section">
+        <h3>1. Flora (Ranking: 1)</h3>
+        <h4>SWOT Analysis</h4>
+        <table class="swot-table">
+            <tbody><tr><th class="strength">Strengths</th><td><ul><li><b>Top-Tier Profitability:</b> Leads all teams in average net profit and NPV, demonstrating a highly effective strategy.</li><li><b>Strong Market Position:</b> Holds a significant 10.4% market share, making it a dominant player.</li><li><b>Effective Marketing Mix:</b> The price ($7.90) and marketing spend ($225k) are generating high, profitable sales.</li></ul></td></tr>
+            <tr><th class="weakness">Weaknesses</th><td><ul><li><b>Severe Liquidity Crisis:</b> Has zero cash and a large overdraft of over $1 million, making it financially fragile.</li><li><b>Inventory Costs:</b> Produced more than it sold, resulting in unnecessary finished goods inventory costs.</li><li><b>High Financial Leverage:</b> Debt ratio is slightly above the industry average, adding to financial risk.</li></ul></td></tr>
+            <tr><th class="opportunity">Opportunities</th><td><ul><li><b>Financial Stabilization:</b> Can use its strong profits to rapidly pay down debt and build a cash reserve.</li><li><b>Market Expansion:</b> Could leverage its strong brand and profitability to enter new markets in the future.</li><li><b>Production Optimization:</b> Can fine-tune production to better match sales forecasts and eliminate inventory waste.</li></ul></td></tr>
+            <tr><th class="threat">Threats</th><td><ul><li><b>Financial Vulnerability:</b> Lack of cash makes the company highly susceptible to unexpected cost increases or sales dips.</li><li><b>Profit Erosion:</b> High interest payments on the overdraft will continue to reduce future net profits until it's cleared.</li><li><b>Competitive Pressure:</b> Financially stable rivals may target its market share while it focuses on fixing its balance sheet.</li></ul></td></tr>
+        </tbody></table>
+        <h4>Performance Evaluation & Suggestions</h4>
+        <p><b>Strategic:</b> The strategy of capturing high, profitable market share is fundamentally excellent but is undermined by reckless financial management.</p>
+        <p><b>Financial:</b> Profitability is top-class, but liquidity is non-existent. The company is profitable on paper but dangerously cash-poor.</p>
+        <p><b>Production:</b> Efficient but slightly over-produced this round, leading to unnecessary inventory holding costs.</p>
+        <p><b>Marketing:</b> The price and marketing budget are perfectly calibrated for high, profitable revenue.</p>
+        <div class="suggestion">
+            <strong>Suggestions for Improvement:</strong>
+            <p>Your absolute priority is to <b>restore liquidity</b>. All profits must be directed toward eliminating the overdraft and building a cash buffer. Defer any expansion plans, R&D, or dividends until the balance sheet is healthy.</p>
+        </div>
+    </div>
+
+    <div class="team-section">
+        <h3>2. Katie (Ranking: 2)</h3>
+        <h4>SWOT Analysis</h4>
+        <table class="swot-table">
+            <tbody><tr><th class="strength">Strengths</th><td><ul><li><b>Flawless Financials:</b> Highly profitable with a strong cash position ($834k) and very low debt (7%).</li><li><b>Market Leadership:</b> Commands a high market share of nearly 11%, demonstrating market power.</li><li><b>Operational Excellence:</b> Perfectly matched production to sales, eliminating inventory costs and maximizing efficiency.</li></ul></td></tr>
+            <tr><th class="weakness">Weaknesses</th><td><ul><li><b>Production Bottleneck:</b> Next period's production capacity (384k) is far below current sales (589k), creating a hard limit on growth.</li><li><b>Underutilized Capital:</b> Holding a large cash balance that is not being actively invested for growth.</li><li><b>Single Market Dependency:</b> All success is currently concentrated in Market 1.</li></ul></td></tr>
+            <tr><th class="opportunity">Opportunities</th><td><ul><li><b>Capacity Expansion:</b> Can and should use its cash to immediately invest in new equipment to fuel growth.</li><li><b>Aggressive Growth:</b> Has the resources to fund R&D to improve product image or be a first-mover into new markets.</li><li><b>Acquisition:</b> Could potentially acquire a failing competitor to gain capacity or market share.</li></ul></td></tr>
+            <tr><th class="threat">Threats</th><td><ul><li><b>Lost Sales & Share:</b> Will lose significant market share as competitors fulfill the demand it cannot meet.</li><li><b>Stagnation:</b> Risks becoming a "cash cow" with no growth, allowing more nimble competitors to innovate and overtake.</li><li><b>Imitation:</b> Competitors will likely copy its successful pricing and marketing strategy, eroding its advantage.</li></ul></td></tr>
+        </tbody></table>
+        <h4>Performance Evaluation & Suggestions</h4>
+        <p><b>Strategic:</b> A perfectly executed strategy of profitable growth and prudent financial management. The only challenge is planning for the next phase of expansion.</p>
+        <p><b>Financial:</b> Impeccable. Strong profits, positive cash flow, and a very healthy balance sheet.</p>
+        <p><b>Production:</b> At its absolute limit. This is a "good problem" to have, but it is now the primary constraint on the company's growth.</p>
+        <p><b>Marketing:</b> The pricing ($7.88) and marketing spend ($190k) are a benchmark of efficiency and effectiveness.</p>
+        <div class="suggestion">
+            <strong>Suggestions for Improvement:</strong>
+            <p>You must <b>immediately invest in equipment</b> to resolve the production bottleneck. This is the most critical action to sustain growth. Use your "war chest" of cash to expand capacity and consider entering Market 2 to diversify.</p>
+        </div>
+    </div>
+
+    <div class="team-section">
+        <h3>3. Jasmine (Ranking: 3)</h3>
+        <h4>SWOT Analysis</h4>
+        <table class="swot-table">
+            <tbody><tr><th class="strength">Strengths</th><td><ul><li><b>Dominant Market Share:</b> Tied for the highest market share at 10.74%, showing strong market penetration.</li><li><b>Proven Profitability:</b> Ranks third in average net profit, proving the business model can be profitable under the right conditions.</li><li><b>High Revenue Generation:</b> The sales and marketing strategy is highly effective at generating top-line revenue.</li></ul></td></tr>
+            <tr><th class="weakness">Weaknesses</th><td><ul><li><b>Extreme Financial Risk:</b> Has zero cash, a massive overdraft ($1.5M), and a high debt ratio (21%).</li><li><b>Unsustainable Model:</b> The "growth at all costs" approach has crippled the balance sheet and is not sustainable.</li><li><b>High-Interest Burden:</b> The overdraft is incurring significant interest charges, directly eating into any potential profits.</li></ul></td></tr>
+            <tr><th class="opportunity">Opportunities</th><td><ul><li><b>Deleveraging:</b> Can use its high sales volume to generate cash and aggressively pay down its high-interest liabilities.</li><li><b>Price Optimization:</b> A small, strategic price increase could significantly boost profitability without sacrificing all of its market share.</li><li><b>Cost Control:</b> Can seek to lower variable costs (e.g., raw materials, labor) to improve its thin margins.</li></ul></td></tr>
+            <tr><th class="threat">Threats</th><td><ul><li><b>High Risk of Bankruptcy:</b> The company is functionally insolvent and highly vulnerable to any operational disruption or cost increase.</li><li><b>Eroding Equity:</b> Continued reliance on overdrafts and loans will destroy shareholder value over time.</li><li><b>Competitor Exploitation:</b> Financially stable competitors can withstand a price war that Jasmine cannot afford.</li></ul></td></tr>
+        </tbody></table>
+        <h4>Performance Evaluation & Suggestions</h4>
+        <p><b>Strategic:</b> The strategy has successfully captured market share but at an unsustainable financial cost. It is a house of cards waiting to collapse.</p>
+        <p><b>Financial:</b> Profits are strong, but liquidity is non-existent and solvency is at high risk. This is a classic case of being "rich on paper, poor in cash."</p>
+        <p><b>Production:</b> Production is well-matched to sales, but the output is not profitable enough to cover the massive financial hole.</p>
+        <p><b>Marketing:</b> Highly effective at generating sales, but the pricing is not high enough to support the company's precarious financial structure.</p>
+        <div class="suggestion">
+            <strong>Suggestions for Improvement:</strong>
+            <p>Immediately pivot from a growth strategy to a <b>financial recovery strategy</b>. All available cash must be used to pay down the overdraft and bank loan. Halt all non-essential spending and consider a modest price increase to improve cash flow.</p>
+        </div>
+    </div>
+
+    
+    
+    <div class="team-section">
+        <h3>4. Sabiha (Ranking: 4)</h3>
+        <h4>SWOT Analysis</h4>
+        <table class="swot-table">
+            <tbody><tr><th class="strength">Strengths</th><td><ul><li><b>Profitable Niche Strategy:</b> Achieved profitability with a high-price ($9.00), high-margin approach.</li><li><b>Positive EBT:</b> One of the few companies to generate positive Earnings Before Tax in this round.</li><li><b>Brand Potential:</b> The high price sets the stage for building a premium brand identity.</li></ul></td></tr>
+            <tr><th class="weakness">Weaknesses</th><td><ul><li><b>Critically Low Liquidity:</b> Zero cash and a massive $2 million overdraft pose an existential threat.</li><li><b>Low Market Share:</b> The high-price strategy has resulted in a very small market footprint (5.4%).</li><li><b>High Debt Load:</b> A 26.5% debt ratio is dangerously high and incurs significant interest costs.</li></ul></td></tr>
+            <tr><th class="opportunity">Opportunities</th><td><ul><li><b>Justify the Price:</b> Can invest in R&D to improve product image and build a premium brand that warrants the high price.</li><li><b>Financial Restructuring:</b> Could seek a large, lower-interest bank loan to consolidate and pay off the high-interest overdraft.</li><li><b>Targeted Marketing:</b> Can focus marketing efforts on a specific high-end consumer segment willing to pay a premium.</li></ul></td></tr>
+            <tr><th class="threat">Threats</th><td><ul><li><b>Extreme Financial Risk:</b> The massive overdraft makes the company incredibly fragile and at risk of bankruptcy.</li><li><b>Price Undercutting:</b> Competitors could easily lower their prices to capture Sabiha's small customer base.</li><li><b>Weak Brand Image:</b> The current product image (0.63) does not support the premium price, making it vulnerable.</li></ul></td></tr>
+        </tbody></table>
+        <h4>Performance Evaluation & Suggestions</h4>
+        <p><b>Strategic:</b> The high-margin niche strategy is valid in theory but has been executed with disastrous financial discipline, putting the entire enterprise at risk.</p>
+        <p><b>Financial:</b> Marginally profitable but functionally insolvent due to the massive overdraft. The financial risk far outweighs the small profit.</p>
+        <p><b>Production:</b> Production (300k) matches sales, but the volume is too low to generate the cash needed to solve the financial crisis.</p>
+        <p><b>Marketing:</b> The high price is not justified by the mediocre brand image, making the value proposition weak.</p>
+        <div class="suggestion">
+            <strong>Suggestions for Improvement:</strong>
+            <p>You must <b>stabilize finances before any other move</b>. Take drastic measures to generate cash and pay down liabilities, including potentially seeking a large bank loan to cover the high-interest overdraft. If you survive, you must invest in R&D to justify your premium price.</p>
+        </div>
+    </div>
+
+    <div class="team-section">
+        <h3>5. Ivy (Ranking: 5)</h3>
+        <h4>SWOT Analysis</h4>
+        <table class="swot-table">
+            <tbody><tr><th class="strength">Strengths</th><td><ul><li><b>Financial Fortress:</b> Excellent financial health with zero debt and a very large cash balance of $3.1 million.</li><li><b>Highly Profitable:</b> Achieved a strong net profit margin of 11.19% this round.</li><li><b>Efficient Operations:</b> Strong gross margin (39.23%) indicates good control over production costs.</li></ul></td></tr>
+            <tr><th class="weakness">Weaknesses</th><td><ul><li><b>Overly Conservative:</b> Sitting on a huge pile of cash without investing it in growth (R&D, marketing, expansion).</li><li><b>Modest Market Share:</b> A 7.3% market share is respectable but underwhelming for a company with such strong financials.</li><li><b>Lack of Aggression:</b> Risks being left behind by more aggressive, growth-oriented competitors.</li></ul></td></tr>
+            <tr><th class="opportunity">Opportunities</th><td><ul><li><b>Deploy the War Chest:</b> Can use its cash to aggressively invest in marketing, R&D, or market expansion.</li><li><b>First-Mover Advantage:</b> Has the capital to be the first and most dominant player to enter Market 2 or 3.</li><li><b>Strategic Investments:</b> Can afford to invest heavily in equipment to boost production capacity and lower unit costs.</li></ul></td></tr>
+            <tr><th class="threat">Threats</th><td><ul><li><b>Risk of Stagnation:</b> The strategy is safe but risks falling behind as the market evolves and competitors grow.</li><li><b>Inefficient Capital:</b> Cash on the balance sheet earns no return and loses value to inflation.</li><li><b>Missed Opportunities:</b> Failing to act decisively means letting competitors capture market growth that Ivy could have had.</li></ul></td></tr>
+        </tbody></table>
+        <h4>Performance Evaluation & Suggestions</h4>
+        <p><b>Strategic:</b> Overly conservative. The strategy is safe and profitable in the short term but misses significant long-term growth opportunities.</p>
+        <p><b>Financial:</b> Flawless. No debt and a huge cash pile provide maximum flexibility.</p>
+        <p><b>Production:</b> Well-managed and efficient, but could easily support higher volumes with investment.</p>
+        <p><b>Marketing:</b> The current marketing and pricing strategy is delivering profits but not significant market share.</p>
+        <div class="suggestion">
+            <strong>Suggestions for Improvement:</strong>
+            <p><b>Be more aggressive.</b> It's time to put your capital to work. Use the cash "war chest" to significantly increase marketing, invest in R&D to build a stronger brand, or be the first to enter and dominate Market 2.</p>
+        </div>
+    </div>
+
+    <div class="team-section">
+        <h3>6. Manaal (Ranking: 6)</h3>
+        <h4>SWOT Analysis</h4>
+        <table class="swot-table">
+            <tbody><tr><th class="strength">Strengths</th><td><ul><li><b>Controlled Debt:</b> Debt ratio (9.06%) is below the industry average, providing some financial stability.</li><li><b>Stable Production:</b> Production is matched to sales, avoiding inventory issues.</li><li><b>Positive Owners' Equity:</b> Still has a solid equity base to build upon.</li></ul></td></tr>
+            <tr><th class="weakness">Weaknesses</th><td><ul><li><b>Unprofitable:</b> Currently operating at a loss with a negative profit margin.</li><li><b>Weak Brand Presence:</b> Very low product image (0.35) makes it hard to compete on factors other than price.</li><li><b>Poor Liquidity:</b> Has zero cash and is reliant on an overdraft to fund operations.</li></ul></td></tr>
+            <tr><th class="opportunity">Opportunities</th><td><ul><li><b>Strategic Repositioning:</b> Can re-evaluate its pricing and marketing to find a profitable niche.</li><li><b>Brand Building:</b> Has the opportunity to invest in R&D to improve its very weak product image.</li><li><b>Cost Reduction:</b> Can analyze its cost structure (COGS, admin) to find efficiencies and improve its bottom line.</li></ul></td></tr>
+            <tr><th class="threat">Threats</th><td><ul><li><b>"Stuck in the Middle":</b> At risk of being squeezed out by both high-volume leaders and high-margin niche players.</li><li><b>Financial Drain:</b> Continued losses will erode its equity and worsen its debt situation.</li><li><b>Low Perceived Value:</b> The weak brand image makes it difficult to raise prices without losing customers.</li></ul></td></tr>
+        </tbody></table>
+        <h4>Performance Evaluation & Suggestions</h4>
+        <p><b>Strategic:</b> The current strategy is ineffective, leading to losses and a weak market position. It lacks a clear competitive advantage.</p>
+        <p><b>Financial:</b> The company is losing money and has no cash, though its debt is currently manageable. This is a worrying combination.</p>
+        <p><b>Production:</b> Production is aligned with sales, but the entire operation is unprofitable from start to finish.</p>
+        <p><b>Marketing:</b> The combination of a weak product image (0.35) and the current price/marketing mix is failing to deliver profitable results.</p>
+        <div class="suggestion">
+            <strong>Suggestions for Improvement:</strong>
+            <p>A <b>strategic pivot is required</b>. Your current approach is not working. Analyze successful competitors like Katie and Flora. Your price ($6.20) is too low to be profitable at your current volume, and your marketing is not creating a brand that can command a higher price. You must choose a clear path: either cut costs dramatically or invest in your brand.</p>
+        </div>
+    </div>
+
+    <div class="team-section">
+        <h3>7. Yuki (Ranking: 7)</h3>
+        <h4>SWOT Analysis</h4>
+        <table class="swot-table">
+            <tbody><tr><th class="strength">Strengths</th><td><ul><li><b>Financial Fortress:</b> Has zero debt and a healthy cash balance of $1.3 million.</li><li><b>Total Financial Flexibility:</b> Can fund any strategic move (R&D, marketing, expansion) without borrowing.</li><li><b>Clean Slate:</b> No legacy issues like overdrafts or inventory to deal with.</li></ul></td></tr>
+            <tr><th class="weakness">Weaknesses</th><td><ul><li><b>Unprofitable Strategy:</b> The current business model is actively losing money despite the clean balance sheet.</li><li><b>Poor Market Penetration:</b> Has one of the lowest market shares (4.4%), indicating a failure to connect with customers.</li><li><b>Strategic Stagnation:</b> The conservative strategy is not only failing to grow but is also leading to operational losses.</li></ul></td></tr>
+            <tr><th class="opportunity">Opportunities</th><td><ul><li><b>Fund a Pivot:</b> Can use its substantial cash reserves to fund a complete strategic overhaul.</li><li><b>Experimentation:</b> Has the financial safety net to test aggressive marketing campaigns or different price points.</li><li><b>Market Entry:</b> Is well-positioned to enter a new market and absorb the initial losses.</li></ul></td></tr>
+            <tr><th class="threat">Threats</th><td><ul><li><b>Cash Burn:</b> The cash buffer is being eroded by operational losses each round.</li><li><b>Irrelevance:</b> With such a low market share, the company risks becoming completely irrelevant to consumers.</li><li><b>Depleting Resources:</b> Without a strategic change, the company will eventually run out of money.</li></ul></td></tr>
+        </tbody></table>
+        <h4>Performance Evaluation & Suggestions</h4>
+        <p><b>Strategic:</b> A failing conservative strategy. Proves that being financially safe is not enough; you must also be competitive.</p>
+        <p><b>Financial:</b> The strong balance sheet (cash-rich, no debt) is being actively eroded by an unprofitable business model.</p>
+        <p><b>Production:</b> Low production volume corresponds to low, unprofitable sales.</p>
+        <p><b>Marketing:</b> With a very low market share, the current strategy is clearly not resonating with the market.</p>
+        <div class="suggestion">
+            <strong>Suggestions for Improvement:</strong>
+            <p>You must <b>use your cash to experiment and find a working strategy</b>. The current approach is a proven failure. Try a significant marketing boost, invest in R&D to differentiate your product, or test a different price point. Your cash is a weapon; it's time to use it.</p>
+        </div>
+    </div>
+
+    <div class="team-section">
+        <h3>8. Domique (Ranking: 8)</h3>
+        <h4>SWOT Analysis</h4>
+        <table class="swot-table">
+            <tbody><tr><th class="strength">Strengths</th><td><ul><li><b>High Market Share:</b> Tied for the top market share at 10.74%, demonstrating strong customer reach.</li><li><b>Extremely Low Debt:</b> An exceptionally low debt ratio of 1.58% means financial risk is minimal.</li><li><b>Strong Brand Image:</b> A product image of 0.75 is solid and provides a good foundation.</li></ul></td></tr>
+            <tr><th class="weakness">Weaknesses</th><td><ul><li><b>Profitless Volume:</b> Despite high sales, the company is losing money on each unit sold.</li><li><b>Flawed Pricing:</b> The price ($5.80) is below the total unit cost ($6.25), guaranteeing a loss.</li><li><b>Poor Liquidity:</b> Has zero cash and is relying on an overdraft to operate.</li></ul></td></tr>
+            <tr><th class="opportunity">Opportunities</th><td><ul><li><b>Path to Profitability:</b> Can incrementally increase its price to make the entire operation profitable.</li><li><b>Leverage Brand:</b> The solid brand image should allow for a price increase without losing all customers.</li><li><b>Refinance Overdraft:</b> Can use future profits to quickly eliminate its small overdraft.</li></ul></td></tr>
+            <tr><th class="threat">Threats</th><td><ul><li><b>Unsustainable Business Model:</b> Continuing to sell at a loss will steadily erode its equity and lead to failure.</li><li><b>Cash Flow Issues:</b> Reliance on an overdraft makes it vulnerable to any disruption in sales.</li><li><b>Price Sensitivity:</b> A price increase might cause a larger-than-expected drop in sales volume.</li></ul></td></tr>
+        </tbody></table>
+        <h4>Performance Evaluation & Suggestions</h4>
+        <p><b>Strategic:</b> A classic case of "profitless prosperity." The strategy is excellent at capturing market share but fundamentally fails at the most important goal: making a profit.</p>
+        <p><b>Financial:</b> Losing money despite having minimal debt. The core business model is flawed because the price is too low.</p>
+        <p><b>Production:</b> High production volume is being sold at a loss, effectively paying customers to take the product.</p>
+        <p><b>Marketing:</b> The price is the only problem. At $5.80, it's set below the total unit cost of $6.25, making a profit impossible.</p>
+        <div class="suggestion">
+            <strong>Suggestions for Improvement:</strong>
+            <p><b>Increase the price.</b> This is the only move that matters right now. A small, strategic increase (e.g., to $6.50) would make the entire operation profitable. Your high market share proves customers want your product; now you must charge a sustainable price for it.</p>
+        </div>
+    </div>
+
+    <div class="team-section">
+        <h3>9. Aram (Ranking: 9)</h3>
+        <h4>SWOT Analysis</h4>
+        <table class="swot-table">
+            <tbody><tr><th class="strength">Strengths</th><td><ul><li></li></ul></td></tr></tbody></table></div>
